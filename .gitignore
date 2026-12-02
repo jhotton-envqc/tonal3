@@ -17,3 +17,22 @@ __pycache__/
 build/
 dist/
 tonal3_v2/data/
+
+# Données de mesure
+*/data/
+
+# Fichiers Excel temporaires
+~$*.xlsx
+
+# Enregistrements audio
+*.wav
+*.flac
+*.zip
+
+# Environnements Python
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
